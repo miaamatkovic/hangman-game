@@ -1,0 +1,300 @@
+﻿Countries: Egypt
+Countries: Finland
+Countries: Slovenia
+Countries: Yemen
+Countries: Australia
+Countries: Cuba
+Countries: Argentina
+Countries: Cyprus
+Countries: Turkey
+Countries: Andorra
+Countries: Portugal
+Countries: England
+Countries: Croatia
+Countries: Madagascar
+Countries: Malta
+Countries: Bulgaria
+Countries: France
+Countries: Luxembourg
+Countries: Germany
+Countries: Spain
+Countries: Peru
+Countries: Brazil
+Countries: Canada
+Countries: Japan
+Countries: Norway
+Countries: Mexico
+Countries: Iceland
+Countries: Italy
+Countries: Hungary
+Countries: Denmark
+Movies & TV Shows: Titanic
+Movies & TV Shows: Friends
+Movies & TV Shows: Oppenheimer
+Movies & TV Shows: Inception
+Movies & TV Shows: Avatar
+Movies & TV Shows: Game of Thrones
+Movies & TV Shows: Batman
+Movies & TV Shows: Castle
+Movies & TV Shows: The Vampire Diaries
+Movies & TV Shows: The Matrix
+Movies & TV Shows: Scream
+Movies & TV Shows: The Avengers
+Movies & TV Shows: Harry Potter
+Movies & TV Shows: Joker
+Movies & TV Shows: The Wolf of Wall Street
+Movies & TV Shows: Parasite
+Movies & TV Shows: The Gentlemen
+Movies & TV Shows: The Hobbit
+Movies & TV Shows: Seven
+Movies & TV Shows: Barbie
+Movies & TV Shows: Divergent
+Movies & TV Shows: Lucifer
+Movies & TV Shows: Fight Club
+Movies & TV Shows: Memento
+Movies & TV Shows: Interstellar
+Movies & TV Shows: Breaking Bad
+Movies & TV Shows: One Tree Hill
+Movies & TV Shows: Stranger Things
+Movies & TV Shows: Gladiator
+Movies & TV Shows: Gossip Girl
+Cities: Oslo
+Cities: Lisbon
+Cities: Prague
+Cities: Barcelona
+Cities: Istanbul
+Cities: Berlin
+Cities: Paris
+Cities: London
+Cities: Dublin
+Cities: Split
+Cities: Abu Dhabi
+Cities: Miami
+Cities: New York
+Cities: Cairo
+Cities: Nice
+Cities: Monte Carlo
+Cities: Canberra
+Cities: Los Angeles
+Cities: Bratislava
+Cities: Madrid
+Cities: Liverpool
+Cities: Athens
+Cities: Sofia
+Cities: Budva
+Cities: Zagreb
+Cities: Sarajevo
+Cities: Amsterdam
+Cities: Tokyo
+Cities: Rome
+Cities: Vienna
+Literature: Iliad and Odyssey
+Literature: Lyric Poetry
+Literature: Novel
+Literature: Dostoevsky
+Literature: Tolstoy
+Literature: Renaissance
+Literature: Baroque
+Literature: Emily Bronte
+Literature: Edgar Allan Poe
+Literature: Epic Poetry
+Literature: Romeo and Juliet
+Literature: Fairy Tale
+Literature: Antigone
+Literature: Realism
+Literature: William Shakespeare
+Literature: Essay
+Literature: Drama
+Literature: Comedy
+Literature: Invocation
+Literature: The Stranger
+Literature: Albert Camus
+Literature: Metaphor
+Literature: Sonnet
+Literature: Tragedy
+Literature: Jane Austen
+Literature: Hamlet
+Literature: Petrarca
+Literature: The Divine Comedy
+Literature: The Great Gatsby
+Literature: Pride and Prejudice
+History: Napoleon Bonaparte
+History: Zeus
+History: Pharaoh
+History: French Revolution
+History: Chronology
+History: Era
+History: Mesopotamia
+History: Map
+History: Ottomans
+History: Museum
+History: Troy
+History: Aphrodite
+History: Tudors
+History: Sultan
+History: Byzantium
+History: Cleopatra
+History: Colonialism
+History: Regency
+History: Dynasty
+History: Gladiator
+History: Roman Empire
+History: Vikings
+History: Middle Ages
+History: Industrial Revolution
+History: World War I
+History: The Black Death
+History: Columbus
+History: The Apollo 11
+History: Berlin Wall
+History: Alexander the Great
+Sports: Penalty
+Sports: Volleyball
+Sports: Football
+Sports: Handball
+Sports: Hockey
+Sports: Gymnastics
+Sports: Tennis
+Sports: Athletics
+Sports: Marathon
+Sports: Skiing
+Sports: Boxing
+Sports: Rowing
+Sports: Halftime
+Sports: Rugby
+Sports: Ball
+Sports: Puck
+Sports: Jersey
+Sports: Match
+Sports: Stadium
+Sports: Basketball
+Sports: Formula One
+Sports: Swimming
+Sports: Badminton
+Sports: Cycling
+Sports: Car
+Sports: Baseball
+Sports: Olympics
+Sports: Helmet
+Sports: Field
+Sports: Cricket
+Animals: Dog
+Animals: Horse
+Animals: Lion
+Animals: Rhinoceros
+Animals: Elephant
+Animals: Flamingo
+Animals: Leopard
+Animals: Panda
+Animals: Kangaroo
+Animals: Jaguar
+Animals: Penguin
+Animals: Parrot
+Animals: Sheep
+Animals: Dolphin
+Animals: Snake
+Animals: Zebra
+Animals: Wolf
+Animals: Goat
+Animals: Fox
+Animals: Bear
+Animals: Deer
+Animals: Crocodile
+Animals: Raccoon
+Animals: Camel
+Animals: Seal
+Animals: Giraffe
+Animals: Octopus
+Animals: Butterfly
+Animals: Squirrel
+Animals: Chameleon
+Food: Pizza
+Food: Pasta
+Food: Hamburger
+Food: Sandwich
+Food: Pancakes
+Food: Chocolate
+Food: Strawberry
+Food: Pineapple
+Food: Watermelon
+Food: Blueberry
+Food: Avocado
+Food: Lasagna
+Food: Risotto
+Food: Croissant
+Food: Ice Cream
+Food: Cheesecake
+Food: Popcorn
+Food: Omlette
+Food: Spaghetti
+Food: Sushi
+Food: Tacos
+Food: Murito
+Food: Mushroom
+Food: Broccoli
+Food: Cucumber
+Food: Peach
+Food: Muffin
+Food: Doughnut
+Food: Guacamole
+Food: Mozzarella
+Technology: Computer
+Technology: Keyboard
+Technology: Monitor
+Technology: Database
+Technology: Algorithm
+Technology: Programming
+Technology: Software
+Technology: Hardware
+Technology: Internet
+Technology: Password
+Technology: Encryption
+Technology: Firewall
+Technology: Server
+Technology: Router
+Technology: Network
+Technology: Compiler
+Technology: Debugging
+Technology: WebSocket
+Technology: JavaScript
+Technology: Python
+Technology: Artificial Intelligence
+Technology: Cloud Computing
+Technology: Operating System
+Technology: Repository
+Technology: Version Control
+Technology: Smartphone
+Technology: Bluetooth
+Technology: Processor
+Technology: Virtual Machine
+Technology: Unit Testing
+Professions: Doctor
+Professions: Teacher
+Professions: Engineer
+Professions: Architect
+Professions: Lawyer
+Professions: Dentist
+Professions: Veterinarian
+Professions: Firefighter
+Professions: Police Officer
+Professions: Journalist
+Professions: Photographer
+Professions: Electrician
+Professions: Plumber
+Professions: Mechanic
+Professions: Accountant
+Professions: Chef
+Professions: Pilot
+Professions: Scientist
+Professions: Programmer
+Professions: Designer
+Professions: Psychologist
+Professions: Pharmacist
+Professions: Nurse
+Professions: Carpenter
+Professions: Translator
+Professions: Librarian
+Professions: Physiotherapist
+Professions: Detective
+Professions: Astronaut
+Professions: Hairdresser
